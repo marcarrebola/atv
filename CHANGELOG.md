@@ -1,5 +1,9 @@
 # Cambios de ATV
 
+## 2.0.1
+
+- Azul claro como color principal de la interfaz y del tema de instalación, con texto en azul oscuro y señales de estado diferenciadas.
+
 ## 2.0.0
 
 - Código estático modular con la estética de ATV v1.4, navegación de jornada y formularios móviles.

@@ -201,7 +201,7 @@ if (!['127.0.0.1','localhost'].includes(location.hostname)) {
     assert(registration.scope.endsWith('/atv/'),'Scope incorrecto.');
     const manifest = await (await fetch('../manifest.webmanifest')).json();
     equals(manifest.scope,'./'); equals(manifest.display,'standalone');
-    const cache = (await caches.keys()).find(key => key.includes('ATV-Agenda-Veterinaria:') && key.endsWith('2.0.0'));
+    const cache = (await caches.keys()).find(key => key.startsWith('ATV-Agenda-Veterinaria:' + registration.scope + ':'));
     assert(cache,'No se encontró la versión de caché.');
     const assets=await (await caches.open(cache)).keys();
     assert(assets.length >= 20 && assets.every(r => !/backup\d|patient-photos/.test(r.url)),'Caché incompleta.');

@@ -162,6 +162,9 @@ async function main() {
     const extra = await context.newPage();
     await extra.goto(url);
     await extra.getByRole('heading',{name:'Mi jornada'}).waitFor();
+    const scopePrefix='ATV-Agenda-Veterinaria:' + url + ':';
+    const originalCache = await page.evaluate(async prefix => (await caches.keys()).find(key => key.startsWith(prefix)),scopePrefix);
+    assert(originalCache,'Falta la caché inicial.');
     serveUpdate = true;
     await page.evaluate(async () => (await navigator.serviceWorker.getRegistration()).update().then(() => {}));
     const update = page.getByRole('button',{name:'Actualizar ahora'});
@@ -183,7 +186,7 @@ async function main() {
     await page.getByRole('button',{name:'Pacientes',exact:true}).click();
     await page.getByRole('button',{name:/Paciente sin red QA/}).waitFor();
     assert(await page.evaluate(async () => (await caches.keys()).some(key => /-qa$/.test(key))));
-    assert(!await page.evaluate(async () => (await caches.keys()).some(key => /:2\.0\.0$/.test(key))));
+    assert(!await page.evaluate(async key => (await caches.keys()).includes(key),originalCache));
     console.log('OK · Actualización espera el formulario y las otras ventanas, cambia de caché y conserva IndexedDB');
 
     await page.evaluate(() => new Promise((resolve,reject) => {

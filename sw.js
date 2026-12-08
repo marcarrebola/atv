@@ -2,13 +2,13 @@
 const scope = self.registration.scope;
 const base = new URL(scope);
 const prefix = 'ATV-Agenda-Veterinaria:' + scope + ':';
-const release = '2.0.0';
+const release = '2.0.1';
 const cacheName = prefix + release;
 // Actualiza la versión y genera las huellas antes de cada despliegue.
 const files = /* precache:start */ {
-  "index.html": "1844869e187215b89e949dbecdc30de735eb840a3e8797acb9aa80f49a41ebff",
-  "manifest.webmanifest": "a022ba4c65ca4ee2e18224073c981e90c5d7aa69c60138ee8e38ec7208de5381",
-  "css/styles.css": "8e9296c290e39cc272afa97e1e5e98b694b68b156c8444a4c5bcb4ef98711890",
+  "index.html": "3b2ebf8f4961896d877e6c5a3c8b171c7893975cdf3d4b618c240ac188212d0e",
+  "manifest.webmanifest": "783a6c7354ebf537d4212f61139d4f7109fad2dee116e2ef2102162da04c2386",
+  "css/styles.css": "fbe07f69ce1f56b0215576b8545a20c939d94d2aa18c9af3e66a97574c4c52c0",
   "templates/medicamentos.csv": "228e3fee65763ef8ef3a9673180f71fc2050cad90495976f3ad1ac17cdb0c59a",
   "js/agenda.js": "e7f2b1cfaa9abf8f7d9b2f4ed10f047adaab3b517c61a720067de33f3623c379",
   "js/app.js": "fea81ca752eb5f3d32f722752fb6a8c68f2ae424acc8ff3081002306f468f895",
@@ -20,7 +20,7 @@ const files = /* precache:start */ {
   "js/model.js": "722994c4e49d11ab6d51bc19c2005b0fdc37d7ef2898dd7aa4d211f6d3644775",
   "js/photos.js": "d57d0654c32d3ca8e972ba96dbbd0b251380858f568d0ab21b1725194b1e402b",
   "js/pwa.js": "68bba50913a63ee83de0074241939ee585d751907206cbca2832cbc77580672b",
-  "js/settings.js": "ed05a1b64522c15f2a843edb8d204fabb6411683ca600aa4ea70782c929ccc13",
+  "js/settings.js": "93c48f69936a9f2f56f745f42c0db1976925cbc055a52847dbc74ecd9034ae14",
   "js/time.js": "17f0f0f9cd396b94533629854c21c2c4261d1f5b7c4bf72954bdf1482ac1d026",
   "js/ui.js": "ad2f17b191e0f807ba7a772cd8389645620b91ad70f604dc59e6f134208871db",
   "icons/apple-touch-icon.png": "c16e0a523650260e87ddec83bd4de79a58659cd94020bb6a65f059194201dbaf",

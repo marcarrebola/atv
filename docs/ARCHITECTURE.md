@@ -1,6 +1,6 @@
 # Arquitectura
 
-`index.html` contiene la estructura accesible. `css/styles.css` conserva la base violeta, las tarjetas blancas, la barra inferior y las señales por categoría de ATV v1.4. Añade margen de áreas seguras, tamaños táctiles y estados con texto. Los ajustes y formularios usan controles nativos, fuentes del sistema y navegación sin dependencias externas.
+`index.html` contiene la estructura accesible. `css/styles.css` usa azul claro como color principal y conserva las tarjetas blancas, la barra inferior y las señales por categoría de ATV v1.4. Añade margen de áreas seguras, tamaños táctiles y estados con texto. Los ajustes y formularios usan controles nativos, fuentes del sistema y navegación sin dependencias externas.
 
 | Módulo | Responsabilidad |
 |---|---|

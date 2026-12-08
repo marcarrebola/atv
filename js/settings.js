@@ -191,7 +191,7 @@ function storageView(ctx) {
       ['Fotos en formato de compatibilidad',ctx.data.photos.filter(row => row.image instanceof ArrayBuffer).length],
       ['Medicamentos',ctx.data.medications.length],['Tareas',ctx.data.tasks.length],
       ['Última copia externa confirmada',metadata(ctx,'external-backup') ? stamp(metadata(ctx,'external-backup').at) : 'Sin registro'],
-      ['Arranque sin conexión',ctx.offline], ['Versión','2.0.0']
+      ['Arranque sin conexión',ctx.offline], ['Versión','2.0.1']
     ];
     status.replaceChildren(...rows.flatMap(([label,value]) => [h('dt',{},label),h('dd',{},value)]));
   }

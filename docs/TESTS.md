@@ -1,4 +1,4 @@
-# Informe de pruebas de ATV 2.0.0
+# Informe de pruebas de ATV 2.0.1
 
 Pruebas con datos sintéticos, en Windows, desde un servidor local con la subruta `/atv/`. La verificación usó motores reales de navegador, IndexedDB y Service Worker.
 
