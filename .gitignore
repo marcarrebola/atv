@@ -1,0 +1,13 @@
+*.atvbackup
+ATV-copia-*.json
+ATV_BACKUP_*
+ATV-medicamentos.csv
+*.sqlite*
+*.idb
+*.db
+clinical-data/
+exports/
+patient-photos/
+node_modules/
+playwright-report/
+test-results/
