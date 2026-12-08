@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#f5f4fc">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="ATV">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./css/styles.css">
+  <title>ATV | Agenda veterinaria</title>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand"><img src="./icons/icon-192.png" alt="" width="42" height="42"><div><small>ATV · HOSPITAL VETERINARIO</small><h1 id="heading">Mi jornada</h1></div></div>
+      <button id="back" type="button" hidden>Volver</button>
+    </header>
+    <p id="offline" class="muted sub" role="status">Comprobando disponibilidad sin conexión…</p>
+    <div id="update" class="card row between" hidden><span>Hay una nueva versión de ATV disponible.</span><button id="apply-update">Actualizar ahora</button></div>
+    <p id="db-status" class="warning" role="alert" hidden></p>
+    <p id="notice" role="status" hidden></p>
+    <div id="content" aria-busy="true"><p>Cargando agenda…</p></div>
+    <noscript>Activa JavaScript para abrir la agenda y acceder al almacenamiento local.</noscript>
+  </main>
+  <nav id="nav" aria-label="Navegación principal">
+    <button data-page="today"><span aria-hidden="true">▦</span>Hoy</button>
+    <button data-page="patients"><span aria-hidden="true">🐾</span>Pacientes</button>
+    <button data-page="hours"><span aria-hidden="true">◷</span>Agenda</button>
+    <button data-page="settings"><span aria-hidden="true">⚙</span>Ajustes</button>
+  </nav>
+  <dialog id="modal" aria-labelledby="modal-heading"></dialog>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
